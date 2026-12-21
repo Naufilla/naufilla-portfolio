@@ -31,7 +31,7 @@ function Skills() {
       title: "Currently Exploring",
       subtitle: "Always learning something new",
       icon: <Rocket size={22} />,
-      skills: ["React Native", "Performance Optimization"],
+      skills: ["React Native", "Performance Optimization", "Next.js"],
     },
   ];
 

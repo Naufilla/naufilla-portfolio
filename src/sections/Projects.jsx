@@ -48,6 +48,17 @@ function Projects() {
       technologies: ["Astro", "JavaScript", "Tailwind CSS"],
       link: "https://www.friendscampus.com/foundation",
     },
+    {
+      number: "06",
+      title: "SkinPurely",
+      category: "Full-Stack E-Commerce Application",
+      description:
+        "A skincare e-commerce platform featuring a dynamic product catalog, product browsing and a responsive shopping experience. Built with React, Node.js, Express and MongoDB.",
+      technologies: ["React", "Node.js", "Express.js", "MongoDB"],
+      link: "https://skinpurely-frontend.vercel.app/",
+      github: "https://github.com/Naufilla/SkinPurely-frontend",
+      backend: "https://github.com/Naufilla/SkinPurely-backend",
+    },
   ];
 
   return (
@@ -98,15 +109,41 @@ function Projects() {
               ))}
             </div>
 
-            <a
-              href={project.link}
-              target="_blank"
-              rel="noreferrer"
-              className="project-link"
-            >
-              View Live Project
-              <ArrowUpRight size={18} />
-            </a>
+            <div className="project-actions">
+              <a
+                href={project.link}
+                target="_blank"
+                rel="noreferrer"
+                className="project-link"
+              >
+                View Live Project
+                <ArrowUpRight size={18} />
+              </a>
+
+              {project.github && (
+                <a
+                  href={project.github}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="project-link"
+                >
+                  <Code2 size={18} />
+                  Frontend
+                </a>
+              )}
+
+              {project.backend && (
+                <a
+                  href={project.backend}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="project-link"
+                >
+                  <Code2 size={18} />
+                  Backend
+                </a>
+              )}
+            </div>
           </motion.article>
         ))}
       </div>
